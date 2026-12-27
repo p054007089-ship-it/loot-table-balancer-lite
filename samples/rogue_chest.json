@@ -1,0 +1,43 @@
+{
+  "name": "Rogue Chest",
+  "slug": "rogue_chest",
+  "description": "Sample single-player dungeon treasure chest drop table (base weights).",
+  "items": [
+    {
+      "id": "copper_coin",
+      "name": "Copper Coin",
+      "rarity": "Common",
+      "weight": 55
+    },
+    {
+      "id": "healing_herb",
+      "name": "Healing Herb",
+      "rarity": "Common",
+      "weight": 15
+    },
+    {
+      "id": "iron_dagger",
+      "name": "Iron Dagger",
+      "rarity": "Uncommon",
+      "weight": 18
+    },
+    {
+      "id": "ember_ring",
+      "name": "Ember Ring",
+      "rarity": "Rare",
+      "weight": 9
+    },
+    {
+      "id": "star_relic",
+      "name": "Star Relic",
+      "rarity": "Epic",
+      "weight": 2.5
+    },
+    {
+      "id": "sun_crown",
+      "name": "Sun Crown",
+      "rarity": "Legendary",
+      "weight": 0.5
+    }
+  ]
+}
