@@ -11,7 +11,7 @@ A lightweight, **zero-dependency** Python 3.9+ CLI for single-player RPG and ind
 ## Quick start
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/p054007089-ship-it/loot-table-balancer-lite.git
 cd loot-table-balancer-lite
 
 python3 loot_lite.py analyze samples/rogue_chest.json
