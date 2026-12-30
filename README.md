@@ -6,7 +6,7 @@
 A lightweight, **zero-dependency** Python 3.9+ CLI for single-player RPG and indie game drop-rate balancing: validate weighted item tables, compute exact base percentages, and run deterministic `mulberry32` simulations (up to 10,000 rolls).
 
 - **Zero network calls, zero third-party packages, offline balance math only.**
-- [Pro Studio ($4.99 with code `LAUNCH`, regular $6.99)](https://hocheung5.gumroad.com/l/loot-table-drop-rate-balancer/LAUNCH) adds soft/hard pity timers, exact Markov drought curves (`p50/p90/p99`), 500,000-roll batch CLI, pity optimizer, 6 genre presets, Godot 4 `.tres` / `LootTable.gd`, Unity `LootTableSO.cs` / JSON, CSV export, and an offline HTML studio.
+- [Pro Studio ($1.99 One-Time)](https://hocheung5.gumroad.com/l/loot-table-drop-rate-balancer) adds soft/hard pity timers, exact Markov drought curves (`p50/p90/p99`), 500,000-roll batch CLI, pity optimizer, 6 genre presets, Godot 4 `.tres` / `LootTable.gd`, Unity `LootTableSO.cs` / JSON, CSV export, and an offline HTML studio.
 
 ## Quick start
 
@@ -23,7 +23,7 @@ Add `--json` for machine-readable CI output. Exit codes: `0` ok, `1` validation 
 
 ## Lite (MIT) vs Pro Studio
 
-| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 w/ `LAUNCH`, Reg. $6.99)](https://hocheung5.gumroad.com/l/loot-table-drop-rate-balancer/LAUNCH) |
+| Capability | Lite (this repo, MIT) | [Pro Studio ($1.99 One-Time)](https://hocheung5.gumroad.com/l/loot-table-drop-rate-balancer) |
 | :--- | :---: | :---: |
 | Base weight validation &amp; percentage breakdown | Included | Included |
 | Deterministic seeded roll simulation (up to 10k) | Included | Included (up to 500k) |
